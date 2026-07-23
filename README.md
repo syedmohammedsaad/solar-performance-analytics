@@ -1,49 +1,50 @@
 # ☀️ Solar Performance Analytics
 
-A Python-based data analytics project that processes **Performance Ratio (PR)** and **Global Horizontal Irradiance (GHI)** datasets to analyze and visualize solar plant performance.
-
-## Features
-
-- Merge PR and GHI datasets into a consolidated CSV
-- Scatter plot of Performance Ratio (PR)
-- GHI-based color coding
-- 30-day moving average trend line
-- Dynamic Target Budget PR with 0.8% annual degradation
-- Average PR statistics:
-  - Last 7 days
-  - Last 30 days
-  - Last 60 days
-  - Last 90 days
-  - Last 365 days
-  - Lifetime
-- Count and percentage of PR values above the Target Budget
-- Optional date-range filtering for visualization
+A Python-based data analytics project that analyzes solar plant performance using historical Performance Ratio (PR) data. The project preprocesses raw solar datasets, computes key performance metrics, and generates insightful visualizations to evaluate plant efficiency over time.
 
 ---
 
-## Project Structure
+## 📌 Features
 
-```text
-.
-├── data/
-│   ├── PR/
-│   └── GHI/
-├── preprocess.py
-├── visualization.py
-├── README.md
+- Data preprocessing and cleaning
+- Performance Ratio (PR) analysis
+- GHI-based scatter plot visualization
+- 30-day moving average
+- Dynamic Target Budget PR line
+- Average PR statistics
+- Percentage of PR values above the Target Budget PR
+- High-quality PNG output graph
+
+---
+
+## 📂 Project Structure
+
+```
+solar-performance-analytics/
+│
+├── data/                     # Input datasets (not included)
+├── output/
+│   └── output-graph.png      # Generated visualization
+├── preprocess.py             # Data preprocessing script
+├── visualize.py              # Visualization script
+├── processed_data.csv        # Processed dataset (generated)
 ├── requirements.txt
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
 ---
 
-## Requirements
+## 🚀 Installation
 
-- Python 3.9+
-- pandas
-- matplotlib
+Clone the repository:
 
-Install the required dependencies:
+```bash
+git clone https://github.com/syedmohammedsaad/solar-performance-analytics.git
+cd solar-performance-analytics
+```
+
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -51,48 +52,42 @@ pip install -r requirements.txt
 
 ---
 
-## Usage
+## 📊 Input Dataset
 
-### 1. Place the input datasets
+Place the required solar dataset inside the `data/` folder before running the project.
 
-Store the PR and GHI files inside the `data/` directory.
+Example:
 
-```text
+```
 data/
-├── PR/
-└── GHI/
+    solar_data.csv
 ```
 
-### 2. Generate the processed dataset
+---
+
+## ▶️ Usage
+
+### Step 1: Preprocess the dataset
 
 ```bash
 python preprocess.py
 ```
 
-This creates:
-
-- `processed_data.csv`
-
-### 3. Generate the visualization
+### Step 2: Generate visualization
 
 ```bash
-python visualization.py
+python visualize.py
 ```
 
-The visualization script supports an optional start and end date.
+The generated graph will be saved as:
 
-Example:
-
-```text
-Start date (YYYY-MM-DD):
-End date (YYYY-MM-DD):
 ```
-
-Press **Enter** to use the complete dataset.
+output/output-graph.png
+```
 
 ---
 
-## Sample Output
+## 📈 Sample Output
 
 The generated visualization includes:
 
@@ -101,32 +96,56 @@ The generated visualization includes:
 - 30-day moving average
 - Dynamic Target Budget PR
 - Average PR statistics
-- Percentage of PR values above the Target Budget
+- Percentage of PR values above Target Budget PR
 
-> **Sample Visualization**
+### Sample Visualization
 
-![Performance Visualization](output-graph.png)
+![Performance Visualization](output/output-graph.png)
 
 ---
 
-## Technologies Used
+## 🛠 Technologies Used
 
 - Python
 - Pandas
+- NumPy
 - Matplotlib
 
 ---
 
-## Notes
+## 📊 Performance Metrics
 
-- The Target Budget PR is calculated dynamically using a base value of **73.9** with an annual degradation of **0.8%** starting from **2019-07-01**.
-- Input datasets are not included in this repository. Place the required datasets inside the `data/` directory before running the project.
+The project computes:
+
+- Daily Performance Ratio
+- Average PR
+- 30-Day Moving Average
+- Dynamic Target Budget PR
+- Percentage of PR above Target Budget
 
 ---
 
-## Author
+## 📷 Output
+
+The visualization displays:
+
+- PR scatter plot
+- Target Budget PR line
+- 30-day moving average
+- PR statistics
+- Date-wise trend analysis
+
+---
+
+## ⚠️ Notes
+
+- Input datasets are **not included** in this repository.
+- Place the required dataset inside the `data/` directory before running the project.
+- Ensure all dependencies are installed before execution.
+
+---
+
+## 👨‍💻 Author
 
 **Syed Mohammed Saad**
 
-- GitHub: https://github.com/<your-username>
-- LinkedIn: https://www.linkedin.com/in/<your-linkedin-profile>
