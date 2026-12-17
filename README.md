@@ -1,3 +1,11 @@
+> **Recruiter quick view**  
+> Solar performance ratio analysis, moving averages and target comparisons.  
+> **Core stack:** Python · Pandas · NumPy · Matplotlib  
+> **Project type:** Portfolio / learning project. See the sections below for dataset provenance, implementation details, setup and limitations.  
+> **Author:** Syed Mohammed Saad · [Portfolio](https://syedmohammedsaad.github.io) · [GitHub](https://github.com/syedmohammedsaad)
+
+---
+
 # ☀️ Solar Performance Analytics
 
 A Python-based data analytics project that analyzes solar plant performance using historical Performance Ratio (PR) data. The project preprocesses raw solar datasets, computes key performance metrics, and generates insightful visualizations to evaluate plant efficiency over time.
